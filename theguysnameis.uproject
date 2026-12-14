@@ -139,5 +139,10 @@
 			"Name": "PerformanceCaptureWorkflow",
 			"Enabled": true
 		}
+	],
+	"TargetPlatforms": [
+		"IOS",
+		"Mac",
+		"Windows"
 	]
 }
